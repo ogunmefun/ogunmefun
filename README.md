@@ -26,7 +26,7 @@ An independent, ongoing research project exploring what a more consistent, conte
 
 Alexandria investigates persistent memory, temporal awareness, uncertainty, respectful disagreement, and responsible adaptation. The aim is to explore continuity and trust in human–AI interaction without treating the system as a replacement for people.
 
-**Status:** experimental research and development; a guided public preview is planned. The public research repository is not a live chat service or a production release.
+**Status:** experimental research and development. [Try the guided preview](https://ogunmefun.github.io/Project-Ouroboros-Research/), a short scripted demonstration. It is not a live chat service or a production release.
 
 [Explore Project Ouroboros Research](https://github.com/ogunmefun/Project-Ouroboros-Research)
 
